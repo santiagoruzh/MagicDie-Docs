@@ -80,6 +80,32 @@
 2. **Blindaje Magnético:** La bobina TDK (`0.34 mm` de espesor) incluye lámina de ferrita integrada; se orienta con la ferrita hacia el PCB/batería y el cobre hacia la cara exterior.
 3. **Vaciado:** Resina epóxica transparente de alto espesor (sin pigmentos de carbón ni metálicos para evitar atenuación RF a 2.4 GHz), relación 2:1, curado lento de 48–72 horas.
 
+
+## 6. Evidencias y Demostración
+
+### 6.1 Prototipo físico
+
+![Prototipo MagicDie](assets/PrototypeMagicDie.png)
+
+### 6.2 Diseño electrónico — Vistas 3D
+
+| Vista frontal | Vista posterior |
+|:---:|:---:|
+| **Front 3D** | **Back 3D** |
+| ![Front 3D](assets/Front%203D.png) | ![Back 3D](assets/Back%203D.png) |
+
+### 6.3 Diseño electrónico — Vistas 2D
+
+| Vista frontal | Vista posterior |
+|:---:|:---:|
+| **Front 2D** | **Back 2D** |
+| ![Front 2D](assets/Front%202D.png) | ![Back 2D](assets/Back%202D.png) |
+
+### 6.4 Documentación técnica
+
+[📄 Descargar esquemático completo en PDF](assets/MagicDiePDF.pdf)
+
+
 ---
 
 ## 6. Evidencias y Demostración
