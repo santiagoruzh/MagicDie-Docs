@@ -61,8 +61,8 @@
 * **Tecnología de Vías:** POFV / Via-in-Pad (`0.15 mm` drill / `0.30 mm` pad, rellenas de epoxi y cubiertas de cobre)
 
 ### Archivos de Fabricación
-* [Descargar Esquemático (PDF)](assets/esquematico_magic_dice.pdf)
-* [Descargar Gerbers + NC Drill (ZIP)](gerbers/PCB_Dado_Final_Gerbers.zip)
+* [Descargar Esquemático (PDF)](assets/MagicDiePDF.pdf)
+* [Descargar Gerbers + NC Drill (ZIP)](gerbers/Gerber_DadoFinal.zip)
 
 ---
 
