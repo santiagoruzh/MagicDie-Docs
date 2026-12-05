@@ -107,8 +107,7 @@
 
 ### 6.4 Documentación técnica
 
-[📄 Descargar esquemático completo en PDF](assets/MagicDiePDF.pdf)
-
+[📄 Descargar Esquemático (PDF)](https://santiagoruzh.github.io/MagicDie-Docs/assets/MagicDiePDF.pdf)
 
 ---
 
