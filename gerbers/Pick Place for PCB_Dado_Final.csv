@@ -1,0 +1,46 @@
+Altium Designer Pick and Place Locations
+C:\Users\Public\Documents\Altium\MagicDie\Project Outputs for MagicDie\Pick Place for PCB_Dado_Final.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       23/11/26
+Time:       22:20
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mm
+
+"Designator","Comment","Layer","Footprint","Footprint Description","Center-X(mm)","Center-Y(mm)","Rotation","Description","ComponentKind","Height(mm)","Ref-X(mm)","Pad-X(mm)","Pad-Y(mm)","Variation","Frequency","Value","Width"
+"U1","DA14531-00000FX2","TopLayer","XCVR_DA14531-00000FX2","","7.6625","3.9370","90","IC RF TxRx + MCU Bluetooth Bluetooth v5.1 2.4GHz 24-WFQFN, FC","Standard","0.0000","7.6625","6.6625","3.0245","Fitted","","",""
+"Reg","TPS7A0533PDQNT","TopLayer","DQN0004A","","16.9470","13.4990","90","200-mA, ultra-low-IQ, high-accuracy, low-dropout voltage regulator with enable","Standard","0.0000","16.9470","16.6220","12.9540","Fitted","","",""
+"Rec pot","BQ51003YFPT","BottomLayer","BGA28N40P7X4_300X188X50N","","10.9760","4.6610","0","BQ51003 Wireless power Receiver","Standard","0.0000","10.9760","10.3760","3.4610","Fitted","","",""
+"R10","Res1","BottomLayer","RES_ERJU02F3600X","","15.2400","1.9050","90","Resistor","Standard","0.0000","15.2400","15.2400","1.3930","Fitted","","316",""
+"R9","Res1","BottomLayer","RES_ERJU02F3600X","","1.5240","12.3190","270","Resistor","Standard","0.0000","1.5240","1.5240","12.8310","Fitted","","10K",""
+"R8","Res1","BottomLayer","RES_ERJU02F3600X","","3.4290","8.6360","270","Resistor","Standard","0.0000","3.4290","3.4290","9.1480","Fitted","","200",""
+"R7","Res1","BottomLayer","RES_ERJU02F3600X","","10.2870","8.0010","270","Resistor","Standard","0.0000","10.2870","10.2870","8.5130","Fitted","","6K",""
+"R6","Res1","BottomLayer","RES_ERJU02F3600X","","5.0800","9.3940","270","Resistor","Standard","0.0000","5.0800","5.0800","9.9060","Fitted","","10K",""
+"R5","Res1","BottomLayer","RES_ERJU02F3600X","","11.6840","8.0010","270","Resistor","Standard","0.0000","11.6840","11.6840","8.5130","Fitted","","9K",""
+"R4","Res1","BottomLayer","RES_ERJU02F3600X","","8.5090","8.3820","270","Resistor","Standard","0.0000","8.5090","8.5090","8.8940","Fitted","","2.2M",""
+"R3","Res1","BottomLayer","RES_ERJU02F3600X","","18.4150","2.0320","90","Resistor","Standard","0.0000","18.4150","18.4150","1.5200","Fitted","","2.2M",""
+"R2","Res1","BottomLayer","RES_ERJU02F3600X","","1.6510","8.6360","270","Resistor","Standard","0.0000","1.6510","1.6510","9.1480","Fitted","","4.7K",""
+"R1","Res1","BottomLayer","RES_ERJU02F3600X","","3.3020","12.0650","270","Resistor","Standard","0.0000","3.3020","3.3020","12.5770","Fitted","","4.7K",""
+"P1","Header 4","BottomLayer","HDR1X4","Connector; Header; 4 Position","6.0960","17.7800","180","Header, 4-Pin","Standard","0.0000","9.9060","9.9060","17.7800","Fitted","","",""
+"Inductor","WR121210-27M8-ID","BottomLayer","PCBComponent_1","","17.5260","10.0090","0","Inductor","Standard","0.0000","13.0260","17.5260","8.5090","Fitted","","8.32uH",""
+"Inductor 1","DFE201610E-2R2M=P2","TopLayer","FP-DFE201610C-IPC_C","","5.7150","13.2080","270","Shielded Wirewound Inductor 2.2uH 20% 1700mA 0.14O 0806 (2016)","Standard","0.0000","5.7150","5.7150","13.8839","Fitted","","",""
+"Cristal","NX2016SA-32MHZ-EXS00A-CS06654","TopLayer","FP-NX2016SA-MFG","","13.8430","2.7825","90","CRYSTAL 32.0000MHZ 8PF SMD","Standard","0.0000","13.8430","14.3680","2.1075","Fitted","32MHz","",""
+"Cargador","BQ25100YFPR","BottomLayer","FP-YFP0006-MFG","","16.2560","17.3450","270","IC BATT CHG LI-ION 1CELL 6DSBGA","Standard","0.0000","16.2560","15.8560","17.5450","Fitted","","",""
+"C12","Cap","BottomLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","15.2400","5.3420","90","Capacitor","Standard","1.3000","15.2400","15.2400","4.8420","Fitted","","22nF",""
+"C11","Cap","BottomLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","16.6370","1.9130","90","Capacitor","Standard","1.3000","16.6370","16.6370","1.4130","Fitted","","22nF",""
+"C10","Cap","BottomLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","18.4150","5.9610","90","Capacitor","Standard","1.3000","18.4150","18.4150","5.4610","Fitted","","0.47uF",""
+"C9","Cap","BottomLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","10.7950","1.2700","180","Capacitor","Standard","1.3000","10.7950","11.2950","1.2700","Fitted","","0.47uF",""
+"C8","Cap","BottomLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","5.2070","4.5640","270","Capacitor","Standard","1.3000","5.2070","5.2070","5.0640","Fitted","","1uF",""
+"C7","Cap","BottomLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","5.2070","6.9720","270","Capacitor","Standard","1.3000","5.2070","5.2070","7.4720","Fitted","","10uF",""
+"C6","Cap","TopLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","17.3910","10.5410","180","Capacitor","Standard","1.3000","17.3910","17.8910","10.5410","Fitted","","1uF",""
+"C5","Cap","BottomLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","13.2080","4.3180","270","Capacitor","Standard","1.3000","13.2080","13.2080","4.8180","Fitted","","15nF",""
+"C4","Cap","BottomLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","8.5090","4.4530","270","Capacitor","Standard","1.3000","8.5090","8.5090","4.9530","Fitted","","15nF",""
+"C3","Cap","TopLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","15.4940","11.4380","270","Capacitor","Standard","1.3000","15.4940","15.4940","11.9380","Fitted","","1uF",""
+"C2","Cap","BottomLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","13.4620","17.5260","270","Capacitor","Standard","1.3000","13.4620","13.4620","18.0260","Fitted","","100nF",""
+"C1","Cap","BottomLayer","0402","Chip Capacitor, Body 1.0x0.5mm, IPC High Density","5.8420","1.5160","270","Capacitor","Standard","1.3000","5.8420","5.8420","2.0161","Fitted","","100uF",""
+"Batería","Constant Voltage Source","BottomLayer","bateria_pads","","10.3030","14.9860","270","Constant Voltage Source","Standard","0.0000","10.3030","9.3030","14.9860","Fitted","","",""
+"Antena","2450AT07A0100T","TopLayer","FP-2450AT07A0100T-MFG","","1.6050","1.6030","90","RF ANT 2.4GHZ CHIP SOLDER SMD","Standard","0.0000","1.6050","1.9050","1.7780","Fitted","2.4GHz","","0.5mm"
+"Acelero","","TopLayer","FP-LGA12-DM00170568-MFG","","17.3950","17.3985","90","ACCEL 2-16G I2C/SPI 12LGA","Standard","0.0000","17.3950","16.6450","16.6360","Fitted","","",""
