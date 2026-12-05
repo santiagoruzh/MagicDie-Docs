@@ -60,9 +60,13 @@
 * **Acabado Superficial:** ENIG (Oro Inmerso) — obligatorio para planaridad en BGA/QFN de paso `0.4 mm`
 * **Tecnología de Vías:** POFV / Via-in-Pad (`0.15 mm` drill / `0.30 mm` pad, rellenas de epoxi y cubiertas de cobre)
 
+
 ### Archivos de Fabricación
-* [Descargar Esquemático (PDF)](assets/MagicDiePDF.pdf)
-* [Descargar Gerbers + NC Drill (ZIP)](gerbers/Gerber_DadoFinal.zip)
+
+[📄 Descargar Esquemático (PDF)](https://santiagoruzh.github.io/MagicDie-Docs/assets/MagicDiePDF.pdf)
+
+[📦 Descargar Gerbers + NC Drill (ZIP)](https://santiagoruzh.github.io/MagicDie-Docs/gerbers/Gerber_DadoFinal.zip)
+
 
 ---
 
